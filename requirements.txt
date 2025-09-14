@@ -1,0 +1,15 @@
+numpy~=2.0
+scipy~=1.10
+librosa~=0.10
+resampy~=0.4
+pandas  # ~=1.5
+# mirdata~=0.3
+note_seq~=0.0.5
+intervaltree~=3.1
+audiomentations~=0.40
+
+torch~=2.5
+# torchaudio
+transformers~=4.46
+
+matplotlib~=3.7
