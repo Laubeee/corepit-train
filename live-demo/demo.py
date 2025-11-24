@@ -19,10 +19,11 @@ HISTORY_CHUNKS = int(RATE / CHUNK_SIZE * SECONDS_TO_DISPLAY)
 PITCH_THRESHOLD = 0.55
 MULTIPITCH_THRESHOLD = 0.66 # 0.35
 MULTIPITCH_THRESHOLD_LOW = 0.3
+CPU = False
 
 MODEL = "C:/projects/music_transcription/models/d2v/m6.9/d2v_v3_211_88e_9-120.pt.tar"
 
-pitch_estimator = D2vRtModel(MODEL, PITCH_THRESHOLD, MULTIPITCH_THRESHOLD, cpu=False)
+pitch_estimator = D2vRtModel(MODEL, PITCH_THRESHOLD, MULTIPITCH_THRESHOLD, cpu=CPU)
 
 # --- Audio Stream Thread ---
 # We use a separate thread to handle audio I/O so the visualization doesn't freeze.

@@ -3,6 +3,7 @@
 !__*__.py
 **/*.pt
 **/*.keras
+local/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
